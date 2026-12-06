@@ -1,0 +1,7 @@
+services:
+  medifolio:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DB_PATH=app.db
